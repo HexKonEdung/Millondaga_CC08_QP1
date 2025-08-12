@@ -1,0 +1,138 @@
+.pagetitle_header{
+
+    display: block;
+    background-color: burlywood;
+    border: 3px solid rgb(236, 134, 0);
+
+}
+
+.pagetitle{
+
+    text-align: center;
+    font-size: 3vh;
+
+}
+
+.navigation{
+    
+    display: block;
+    background-color: burlywood;
+    border: 3px solid rgb(236, 134, 0);
+    margin-top: 1vh;
+    text-align: center;
+    
+
+}
+
+.main_content{
+
+
+
+}
+
+.aside1{
+
+    display: inline-block;
+    background-color: bisque;
+    height: 60vh;
+    width: 60vw;
+    border: 3px solid rgb(236, 134, 0);
+    margin-right: 1vh
+
+
+}
+
+.aside2{
+
+    display: inline-block;
+    background-color: bisque;
+    height: 60vh;
+    width: 35vw;
+    border: 3px solid rgb(236, 134, 0);
+    margin-left: 1vh;
+    margin-top: 1vh
+
+
+}
+
+.section1{
+
+    display: inline-block;
+    background-color: bisque;
+    height: 15vh;
+    width: 48vw;
+    border: 3px solid rgb(236, 134, 0);
+    margin-right: 1vh;
+    margin-top: 1vh;
+    
+
+}
+
+.section2{
+
+    display: inline-block;
+    background-color: bisque;
+    height: 15vh;
+    width: 48vw;
+    border: 3px solid rgb(236, 134, 0);
+    margin-left: 1vh;
+    margin-top: 1vh;
+    
+    
+}
+
+.footer_page{
+
+    display: block;
+    background-color: burlywood;
+    border: 3px solid rgb(236, 134, 0);
+    margin-top: 1vh;
+
+}
+
+
+
+
+
+
+
+@media screen and (max-width: 1000px) {
+
+    .aside1{
+
+    display: block;
+    height: 60vh;
+    width: 90vw;
+    margin: 1vh
+
+    }
+
+    .aside2{
+
+    display: block;
+    height: 60vh;
+    width: 90vw;
+    margin: 1vh
+
+    }
+
+    .section1{
+
+    display: block;
+    height: 15vh;
+    width: 90vw;
+    margin: 1vh
+
+    }
+
+    .section2{
+
+    display: block;
+    
+    height: 15vh;
+    width: 90vw;
+    margin: 1vh
+
+    }
+
+}
